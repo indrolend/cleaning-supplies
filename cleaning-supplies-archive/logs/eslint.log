@@ -1,0 +1,18 @@
+
+Oops! Something went wrong! :(
+
+ESLint: 8.57.1
+
+TypeError: Cannot read config file: /Users/joelgutierrez/indrolend-website/.eslintrc.js
+Error: Missing parameter 'recommendedConfig' in FlatCompat constructor.
+Referenced from: 
+    at getEslintRecommendedConfig (/Users/joelgutierrez/indrolend-website/node_modules/@eslint/eslintrc/dist/eslintrc.cjs:4229:27)
+    at ConfigArrayFactory._loadExtendedBuiltInConfig (/Users/joelgutierrez/indrolend-website/node_modules/@eslint/eslintrc/dist/eslintrc.cjs:3185:50)
+    at ConfigArrayFactory._loadExtends (/Users/joelgutierrez/indrolend-website/node_modules/@eslint/eslintrc/dist/eslintrc.cjs:3151:29)
+    at ConfigArrayFactory._normalizeObjectConfigDataBody (/Users/joelgutierrez/indrolend-website/node_modules/@eslint/eslintrc/dist/eslintrc.cjs:3095:25)
+    at _normalizeObjectConfigDataBody.next (<anonymous>)
+    at ConfigArrayFactory._normalizeObjectConfigData (/Users/joelgutierrez/indrolend-website/node_modules/@eslint/eslintrc/dist/eslintrc.cjs:3040:20)
+    at _normalizeObjectConfigData.next (<anonymous>)
+    at ConfigArrayFactory.create (/Users/joelgutierrez/indrolend-website/node_modules/@eslint/eslintrc/dist/eslintrc.cjs:2835:16)
+    at FlatCompat.config (/Users/joelgutierrez/indrolend-website/node_modules/@eslint/eslintrc/dist/eslintrc.cjs:4243:47)
+    at FlatCompat.extends (/Users/joelgutierrez/indrolend-website/node_modules/@eslint/eslintrc/dist/eslintrc.cjs:4297:21)

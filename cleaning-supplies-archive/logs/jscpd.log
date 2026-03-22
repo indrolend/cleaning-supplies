@@ -1,0 +1,223 @@
+Clone found (javascript):
+ - [1m[32mlegacy/js/engines/genie-transition.js[39m[22m [94:5 - 105:13] (11 lines, 130 tokens)
+   [1m[32mlegacy/js/engines/genie-transition.js[39m[22m [22:5 - 33:12]
+
+Clone found (javascript):
+ - [1m[32mlegacy/js/engines/genie-transition.js[39m[22m [136:2 - 154:44] (18 lines, 152 tokens)
+   [1m[32mlegacy/js/engines/genie-transition.js[39m[22m [50:5 - 68:24]
+
+Clone found (javascript):
+ - [1m[32mjs/spa/views/musicView.js[39m[22m [39:7 - 63:5] (24 lines, 145 tokens)
+   [1m[32mjs/spa/views/socialView.js[39m[22m [29:5 - 55:80]
+
+Clone found (javascript):
+ - [1m[32mjs/spa/views/musicView.js[39m[22m [93:9 - 105:6] (12 lines, 106 tokens)
+   [1m[32mjs/spa/views/socialView.js[39m[22m [58:5 - 70:7]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/journal.html[39m[22m [1:1 - 7:20] (6 lines, 78 tokens)
+   [1m[32mlegacy/pages/spotify-demo.html[39m[22m [1:1 - 7:37]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/journal.html[39m[22m [10:10 - 17:20] (7 lines, 73 tokens)
+   [1m[32mlegacy/pages/spotify-demo.html[39m[22m [9:5 - 16:29]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/home.html[39m[22m [1:1 - 21:57] (20 lines, 109 tokens)
+   [1m[32mlegacy/pages/tictactoe.html[39m[22m [1:1 - 21:75]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/home.html[39m[22m [73:2 - 81:29] (8 lines, 92 tokens)
+   [1m[32mlegacy/pages/journal.html[39m[22m [10:2 - 18:22]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/gallery.html[39m[22m [1:1 - 19:2] (18 lines, 99 tokens)
+   [1m[32mlegacy/pages/tictactoe.html[39m[22m [1:1 - 20:7]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/gallery.html[39m[22m [16:7 - 21:15] (5 lines, 64 tokens)
+   [1m[32mlegacy/pages/spotify-demo.html[39m[22m [3:5 - 7:37]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/gallery.html[39m[22m [21:15 - 26:41] (5 lines, 72 tokens)
+   [1m[32mlegacy/pages/tictactoe.html[39m[22m [24:13 - 29:43]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/discography.html[39m[22m [1:1 - 26:127] (25 lines, 145 tokens)
+   [1m[32mlegacy/pages/tictactoe.html[39m[22m [1:1 - 26:78]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/discography.html[39m[22m [30:110 - 39:45] (9 lines, 111 tokens)
+   [1m[32mlegacy/pages/home.html[39m[22m [30:93 - 39:38]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/discography.html[39m[22m [51:5 - 60:2] (9 lines, 63 tokens)
+   [1m[32mlegacy/pages/home.html[39m[22m [51:2 - 61:7]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/discography.html[39m[22m [70:12 - 78:26] (8 lines, 91 tokens)
+   [1m[32mlegacy/pages/spotify-demo.html[39m[22m [9:5 - 18:22]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/dev-history.html[39m[22m [1:1 - 7:32] (6 lines, 78 tokens)
+   [1m[32mlegacy/pages/spotify-demo.html[39m[22m [1:1 - 7:37]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/dev-history.html[39m[22m [10:2 - 18:26] (8 lines, 94 tokens)
+   [1m[32mlegacy/pages/journal.html[39m[22m [10:2 - 18:22]
+
+Clone found (markup):
+ - [1m[32mlegacy/pages/dev-history.html[39m[22m [41:11 - 155:2] (114 lines, 759 tokens)
+   [1m[32mlegacy/pages/journal.html[39m[22m [42:11 - 156:2]
+
+Clone found (javascript):
+ - [1m[32mlegacy/js/spotify-artists-stats.js[39m[22m [27:5 - 43:6] (16 lines, 97 tokens)
+   [1m[32mlegacy/js/spotify-integration.js[39m[22m [143:3 - 160:4]
+
+Clone found (javascript):
+ - [1m[32mlegacy/js/spotify-analytics.js[39m[22m [12:20 - 33:4] (21 lines, 140 tokens)
+   [1m[32mlegacy/js/spotify-artists-stats.js[39m[22m [22:11 - 160:4]
+
+Clone found (javascript):
+ - [1m[32mlegacy/js/dev-history.js[39m[22m [95:7 - 106:7] (11 lines, 107 tokens)
+   [1m[32mlegacy/js/dev-history.js[39m[22m [80:3 - 91:9]
+
+Clone found (javascript):
+ - [1m[32mlegacy/js/dev-history.js[39m[22m [137:5 - 148:6] (11 lines, 107 tokens)
+   [1m[32mlegacy/js/dev-history.js[39m[22m [81:7 - 106:5]
+
+Clone found (javascript):
+ - [1m[32masymptote/src/ui.js[39m[22m [341:20 - 351:15] (10 lines, 83 tokens)
+   [1m[32masymptote/src/ui.js[39m[22m [207:23 - 217:23]
+
+Clone found (javascript):
+ - [1m[32masymptote/src/ui.js[39m[22m [361:7 - 376:8] (15 lines, 144 tokens)
+   [1m[32masymptote/src/ui.js[39m[22m [219:10 - 235:3]
+
+Clone found (javascript):
+ - [1m[32masymptote/src/ui.js[39m[22m [413:14 - 430:2] (17 lines, 124 tokens)
+   [1m[32masymptote/src/ui.js[39m[22m [260:9 - 277:2]
+
+Clone found (javascript):
+ - [1m[32masymptote/src/settings.js[39m[22m [349:1 - 367:7] (18 lines, 150 tokens)
+   [1m[32masymptote/src/settings.js[39m[22m [305:9 - 323:7]
+
+Clone found (javascript):
+ - [1m[32masymptote/src/settings.js[39m[22m [389:13 - 407:28] (18 lines, 148 tokens)
+   [1m[32masymptote/src/settings.js[39m[22m [305:9 - 323:6]
+
+Clone found (javascript):
+ - [1m[32masymptote/src/main-simple.js[39m[22m [34:2 - 42:16] (8 lines, 83 tokens)
+   [1m[32masymptote/src/main.js[39m[22m [65:2 - 73:23]
+
+Clone found (javascript):
+ - [1m[32masymptote/src/gathering.js[39m[22m [109:5 - 115:19] (6 lines, 106 tokens)
+   [1m[32masymptote/src/gathering.js[39m[22m [69:5 - 75:15]
+
+Clone found (javascript):
+ - [1m[32masymptote/src/achievements.js[39m[22m [391:23 - 397:3] (6 lines, 78 tokens)
+   [1m[32masymptote/src/achievements.js[39m[22m [377:21 - 383:2]
+
+Clone found (markdown):
+ - [1m[32mlive_spotify_stats_with_ocrparsing_and_api/OCR_EXAMPLES_QUICK_START.md[39m[22m [7:1 - 34:30] (27 lines, 125 tokens)
+   [1m[32mlive_spotify_stats_with_ocrparsing_and_api/ocr/OCR_EXAMPLES_QUICK_START.md[39m[22m [11:1 - 38:18]
+
+Clone found (markdown):
+ - [1m[32mlive_spotify_stats_with_ocrparsing_and_api/OCR_EXAMPLES_QUICK_START.md[39m[22m [34:1 - 56:4] (22 lines, 139 tokens)
+   [1m[32mlive_spotify_stats_with_ocrparsing_and_api/ocr/OCR_EXAMPLES_QUICK_START.md[39m[22m [42:1 - 64:4]
+
+Clone found (markdown):
+ - [1m[32mdocs/AGENT_RULES.md[39m[22m [13:28 - 29:7] (16 lines, 220 tokens)
+   [1m[32m.continue/rules/continue_rules_copilot_Version3.md[39m[22m [13:33 - 29:3]
+
+Clone found (markdown):
+ - [1m[32mdocs/AGENT_RULES.md[39m[22m [31:1 - 87:7] (56 lines, 873 tokens)
+   [1m[32m.continue/rules/continue_rules_copilot_Version3.md[39m[22m [31:1 - 87:3]
+
+Clone found (markdown):
+ - [1m[32mdocs/AGENT_RULES.md[39m[22m [89:1 - 99:7] (10 lines, 108 tokens)
+   [1m[32m.continue/rules/continue_rules_copilot_Version3.md[39m[22m [89:1 - 99:3]
+
+Clone found (markdown):
+ - [1m[32mdocs/AGENT_RULES.md[39m[22m [101:1 - 113:5] (12 lines, 160 tokens)
+   [1m[32m.continue/rules/continue_rules_copilot_Version3.md[39m[22m [101:1 - 113:5]
+
+Clone found (css):
+ - [1m[32mcss/dev-history.css[39m[22m [29:2 - 57:19] (28 lines, 231 tokens)
+   [1m[32mcss/journal.css[39m[22m [29:2 - 57:15]
+
+Clone found (css):
+ - [1m[32mcss/dev-history.css[39m[22m [73:2 - 90:30] (17 lines, 153 tokens)
+   [1m[32mcss/journal.css[39m[22m [73:2 - 90:15]
+
+Clone found (css):
+ - [1m[32mcss/dev-history.css[39m[22m [86:2 - 208:23] (122 lines, 730 tokens)
+   [1m[32mcss/journal.css[39m[22m [93:8 - 215:20]
+
+Clone found (javascript):
+ - [1m[32mcleaning-supplies/extract-comments-all.js[39m[22m [20:23 - 42:4] (22 lines, 239 tokens)
+   [1m[32mcleaning-supplies/extract-comments.js[39m[22m [8:19 - 30:8]
+
+Clone found (javascript):
+ - [1m[32mcleaning-supplies/cleaning-supplies.js[39m[22m [47:2 - 70:2] (23 lines, 267 tokens)
+   [1m[32mcleaning-supplies/cleaning-supplies.mjs[39m[22m [55:2 - 78:2]
+
+Clone found (javascript):
+ - [1m[32mbackend/spotify-backend.js[39m[22m [222:33 - 238:2] (16 lines, 114 tokens)
+   [1m[32mbackend/spotify-backend.js[39m[22m [186:30 - 202:9]
+
+Clone found (markup):
+ - [1m[32masymptote/index.html[39m[22m [1:1 - 21:57] (20 lines, 109 tokens)
+   [1m[32mlegacy/pages/tictactoe.html[39m[22m [1:1 - 21:75]
+
+Clone found (markdown):
+ - [1m[32m.github/copilot-instructions.md[39m[22m [3:1 - 113:5] (110 lines, 1454 tokens)
+   [1m[32mdocs/AGENT_RULES.md[39m[22m [3:1 - 113:5]
+
+Clone found (markup):
+ - [1m[32mspa.html[39m[22m [3:5 - 12:24] (9 lines, 63 tokens)
+   [1m[32mlegacy/pages/home.html[39m[22m [16:7 - 26:78]
+
+Clone found (markup):
+ - [1m[32mspa.html[39m[22m [24:5 - 34:6] (10 lines, 57 tokens)
+   [1m[32mlegacy/pages/spotify-demo.html[39m[22m [10:5 - 16:2]
+
+Clone found (markdown):
+ - [1m[32mAI_WORKFLOW_BEST_PRACTICES.md[39m[22m [231:1 - 244:6] (13 lines, 218 tokens)
+   [1m[32mAI_WORKFLOW_BEST_PRACTICES.md[39m[22m [118:1 - 131:6]
+
+Clone found (markdown):
+ - [1m[32mAI_WORKFLOW_BEST_PRACTICES.md[39m[22m [244:2 - 252:2] (8 lines, 145 tokens)
+   [1m[32mAI_WORKFLOW_BEST_PRACTICES.md[39m[22m [131:2 - 137:4]
+
+Clone found (markdown):
+ - [1m[32mAI_WORKFLOW_BEST_PRACTICES.md[39m[22m [252:1 - 264:6] (12 lines, 285 tokens)
+   [1m[32mAI_WORKFLOW_BEST_PRACTICES.md[39m[22m [141:1 - 153:6]
+
+Clone found (markdown):
+ - [1m[32mAI_WORKFLOW_BEST_PRACTICES.md[39m[22m [272:130 - 279:2] (7 lines, 132 tokens)
+   [1m[32mAI_WORKFLOW_BEST_PRACTICES.md[39m[22m [207:66 - 214:2]
+
+[90m┌────────────[39m[90m┬────────────────[39m[90m┬─────────────[39m[90m┬──────────────[39m[90m┬──────────────[39m[90m┬──────────────────[39m[90m┬───────────────────┐[39m
+[90m│[39m[31m Format     [39m[90m│[39m[31m Files analyzed [39m[90m│[39m[31m Total lines [39m[90m│[39m[31m Total tokens [39m[90m│[39m[31m Clones found [39m[90m│[39m[31m Duplicated lines [39m[90m│[39m[31m Duplicated tokens [39m[90m│[39m
+[90m├────────────[39m[90m┼────────────────[39m[90m┼─────────────[39m[90m┼──────────────[39m[90m┼──────────────[39m[90m┼──────────────────[39m[90m┼───────────────────┤[39m
+[90m│[39m javascript [90m│[39m 57             [90m│[39m 11103       [90m│[39m 83874        [90m│[39m 19           [90m│[39m 283 (2.55%)      [90m│[39m 2520 (3%)         [90m│[39m
+[90m├────────────[39m[90m┼────────────────[39m[90m┼─────────────[39m[90m┼──────────────[39m[90m┼──────────────[39m[90m┼──────────────────[39m[90m┼───────────────────┤[39m
+[90m│[39m python     [90m│[39m 2              [90m│[39m 535         [90m│[39m 3537         [90m│[39m 0            [90m│[39m 0 (0%)           [90m│[39m 0 (0%)            [90m│[39m
+[90m├────────────[39m[90m┼────────────────[39m[90m┼─────────────[39m[90m┼──────────────[39m[90m┼──────────────[39m[90m┼──────────────────[39m[90m┼───────────────────┤[39m
+[90m│[39m markdown   [90m│[39m 31             [90m│[39m 5281        [90m│[39m 47820        [90m│[39m 11           [90m│[39m 293 (5.55%)      [90m│[39m 3859 (8.07%)      [90m│[39m
+[90m├────────────[39m[90m┼────────────────[39m[90m┼─────────────[39m[90m┼──────────────[39m[90m┼──────────────[39m[90m┼──────────────────[39m[90m┼───────────────────┤[39m
+[90m│[39m markup     [90m│[39m 16             [90m│[39m 1846        [90m│[39m 14334        [90m│[39m 17           [90m│[39m 287 (15.55%)     [90m│[39m 2157 (15.05%)     [90m│[39m
+[90m├────────────[39m[90m┼────────────────[39m[90m┼─────────────[39m[90m┼──────────────[39m[90m┼──────────────[39m[90m┼──────────────────[39m[90m┼───────────────────┤[39m
+[90m│[39m yaml       [90m│[39m 1              [90m│[39m 22          [90m│[39m 119          [90m│[39m 0            [90m│[39m 0 (0%)           [90m│[39m 0 (0%)            [90m│[39m
+[90m├────────────[39m[90m┼────────────────[39m[90m┼─────────────[39m[90m┼──────────────[39m[90m┼──────────────[39m[90m┼──────────────────[39m[90m┼───────────────────┤[39m
+[90m│[39m json       [90m│[39m 7              [90m│[39m 706         [90m│[39m 4365         [90m│[39m 0            [90m│[39m 0 (0%)           [90m│[39m 0 (0%)            [90m│[39m
+[90m├────────────[39m[90m┼────────────────[39m[90m┼─────────────[39m[90m┼──────────────[39m[90m┼──────────────[39m[90m┼──────────────────[39m[90m┼───────────────────┤[39m
+[90m│[39m css        [90m│[39m 8              [90m│[39m 3004        [90m│[39m 19901        [90m│[39m 3            [90m│[39m 167 (5.56%)      [90m│[39m 1114 (5.6%)       [90m│[39m
+[90m├────────────[39m[90m┼────────────────[39m[90m┼─────────────[39m[90m┼──────────────[39m[90m┼──────────────[39m[90m┼──────────────────[39m[90m┼───────────────────┤[39m
+[90m│[39m bash       [90m│[39m 3              [90m│[39m 68          [90m│[39m 566          [90m│[39m 0            [90m│[39m 0 (0%)           [90m│[39m 0 (0%)            [90m│[39m
+[90m├────────────[39m[90m┼────────────────[39m[90m┼─────────────[39m[90m┼──────────────[39m[90m┼──────────────[39m[90m┼──────────────────[39m[90m┼───────────────────┤[39m
+[90m│[39m [1mTotal:[22m     [90m│[39m 125            [90m│[39m 22565       [90m│[39m 174516       [90m│[39m 50           [90m│[39m 1030 (4.56%)     [90m│[39m 9650 (5.53%)      [90m│[39m
+[90m└────────────[39m[90m┴────────────────[39m[90m┴─────────────[39m[90m┴──────────────[39m[90m┴──────────────[39m[90m┴──────────────────[39m[90m┴───────────────────┘[39m
+[90mFound 50 clones.[39m
+[3m[90mDetection time:[39m[23m: 1.353s
